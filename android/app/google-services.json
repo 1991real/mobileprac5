@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "214161853504",
+    "project_id": "firstproject-7addb",
+    "storage_bucket": "firstproject-7addb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214161853504:android:7b202fd6c4324faa3de3a5",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_practos5"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB6GW-9iB8bJw07yo-Z6Ix4zztLzDdCLdY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
